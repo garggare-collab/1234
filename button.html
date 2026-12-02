@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>버튼</title>
+  <style>
+    body {
+      min-height: 100vh;
+      margin: 0;
+      display: grid;
+      place-items: center;
+      background: #f4f6fa;
+      font-family: system-ui, sans-serif;
+    }
+
+    button {
+      padding: 0.75rem 1.25rem;
+      border: 0;
+      border-radius: 0.5rem;
+      background: #1d4ed8;
+      color: white;
+      font: inherit;
+      cursor: pointer;
+    }
+
+    button:focus-visible {
+      outline: 3px solid #1d4ed8;
+      outline-offset: 4px;
+    }
+  </style>
+</head>
+<body>
+  <button type="button" onclick="alert('버튼을 눌렀어요!')">눌러 보기</button>
+</body>
+</html>
